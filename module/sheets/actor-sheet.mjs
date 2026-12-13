@@ -1,6 +1,7 @@
 import { AUG } from "../config.mjs";
 import { rolarTeste, atacar, rolarDano, usarPoder } from "../rolls.mjs";
 import { abrirDialogoImagem } from "../dialogo-imagem.mjs";
+import { abrirPermissoes } from "../permissoes.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
@@ -130,6 +131,17 @@ export class AugActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   /* ------------------------------------------------------------------ */
   /*  Renderização                                                       */
   /* ------------------------------------------------------------------ */
+
+  async _onFirstRender(context, options) {
+    await super._onFirstRender(context, options);
+    // Mestre: botão direito numa perícia, arma, equipamento ou poder -> permissões daquele item.
+    this._createContextMenu(() => [{
+      label: "OWNERSHIP.Configure",
+      icon: "fa-solid fa-user-lock",
+      visible: () => game.user.isGM,
+      onClick: (evento, linha) => abrirPermissoes(this.actor.items.get(linha.dataset.itemId))
+    }], "[data-item-id]", { fixed: true, hookName: "getLotmItemContextOptions", parentClassHooks: false });
+  }
 
   _onRender(context, options) {
     super._onRender(context, options);

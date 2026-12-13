@@ -159,7 +159,18 @@
       "ou": "ou",
       "escolher": "Escolher arquivo",
       "aplicar": "Aplicar",
-      "cancelar": "Cancelar"
+      "cancelar": "Cancelar",
+      "zoom": "Zoom",
+      "ajuste": "Arraste para posicionar o rosto no token, use a roda do mouse para o zoom",
+      "restaurar": "Restaurar posição"
+    },
+    "Importar": {
+      "botao": "Importar ficha",
+      "sucesso": "{nome} importado.",
+      "falha": "Não foi possível importar {arquivo}: {erro}"
+    },
+    "Permissoes": {
+      "personagem": "Configurar permissões do personagem"
     }
   }
 }

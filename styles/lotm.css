@@ -203,12 +203,21 @@
 /* ---- Janela de imagem ---- */
 .lotm-dialogo .lotm-colar { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .lotm-dialogo .zona {
-  width: 100%; min-height: 220px; display: flex; align-items: center; justify-content: center; text-align: center;
+  position: relative; width: 100%; display: flex; align-items: center; justify-content: center; text-align: center;
   border: 2px dashed #8d281e; border-radius: 6px; background: rgba(80, 32, 12, .08); cursor: pointer; padding: 10px;
 }
 .lotm-dialogo .zona:focus, .lotm-dialogo .zona.sobre { outline: none; border-style: solid; background: rgba(80, 32, 12, .18); }
+.lotm-dialogo .zona.com-imagem { cursor: grab; }
 .lotm-dialogo .zona i { font-size: 36px; color: #8d281e; }
 .lotm-dialogo .zona p { margin: 6px 0 2px; font-weight: bold; }
-.lotm-dialogo .zona .previa { max-width: 100%; max-height: 260px; border-radius: 4px; }
+.lotm-dialogo .zona .previa { width: 100%; max-width: 300px; aspect-ratio: 1; touch-action: none; }
+.lotm-dialogo .zona .instrucao {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  pointer-events: none; text-shadow: 0 0 4px #fff, 0 0 8px #fff;
+}
+.lotm-dialogo .zona .instrucao[hidden] { display: none; }
+.lotm-dialogo .ajuste { display: flex; align-items: center; gap: 8px; width: 100%; }
+.lotm-dialogo .ajuste input[type="range"] { flex: 1; }
+.lotm-dialogo .ajuste .restaurar { flex: 0 0 auto; width: 28px; height: 28px; }
 .lotm-dialogo .ou { font-size: 12px; opacity: .7; }
 .lotm-dialogo .escolher { width: auto; padding: 4px 16px; }

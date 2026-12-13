@@ -6,15 +6,33 @@ poderes, background, anotações, lixeira e receitas) e as fórmulas foram repro
 
 ## Instalação
 
-1. Feche o Foundry (ou volte à tela de seleção de sistemas).
-2. Copie a pasta `lotm` inteira para `Data/systems/` (a pasta precisa se chamar exatamente `lotm`).
-3. Reinicie o Foundry, crie um mundo escolhendo **Lord of the Mysteries** como sistema.
-4. Crie um ator do tipo **Personagem**: ele já nasce com as 26 perícias da planilha.
+1. No Foundry, vá em **Sistemas de Jogo → Instalar Sistema** e cole no campo **URL do Manifesto**:
+   ```
+   https://github.com/Augusto-ALN/lotm-foundryvtt/releases/latest/download/system.json
+   ```
+2. Crie um mundo escolhendo **Lord of the Mysteries** como sistema.
+3. Crie um ator do tipo **Personagem**: ele já nasce com as 26 perícias da planilha.
 
-## Criar o Ermest Willingham (exemplo)
+## Importar fichas
 
-No Foundry, crie uma macro do tipo **Script** com o conteúdo de `exemplos/importar-ermest.js` e execute-a.
-Ela cria o personagem completo, com as perícias, 4 armas e 3 rituais já como itens.
+Na aba **Atores**, clique em **Importar ficha** e escolha um ou mais arquivos:
+
+- **`.xlsx` no formato da planilha Ficha Aug**: a planilha é lida direto no Foundry (atributos, perícias com
+  Skill Points e bônus, Vida, Espiritualidade, Sanidade, carteira e todos os textos).
+- **`.json` de ator**, por exemplo `exemplos/ermest-willingham.json`: cria o Ermest Willingham completo,
+  com as perícias, 4 armas e 3 rituais.
+
+Precisa da permissão de criar atores (Assistente ou Mestre, por padrão).
+
+## Permissões (Mestre)
+
+O Mestre configura as permissões pelo botão direito:
+
+- **Atores, itens, diários, cenas, tabelas e pastas** (barra lateral): **Configurar Permissões**, nativo do Foundry.
+- **Perícias, armas, equipamentos e poderes dentro da ficha**: botão direito na linha do item.
+- **Jogadores** (lista no canto inferior esquerdo): **Configurar permissões do personagem**.
+- **Tokens na cena**: botão direito no token e clique no cadeado do HUD.
+- **A própria ficha**: menu do cabeçalho da ficha.
 
 ## Fórmulas da planilha
 
@@ -43,14 +61,6 @@ O dado base fica em `module/config.mjs` (`dado: "1d20"`).
   como campos de texto rico.
 - A Vida e a Espiritualidade aparecem como barras no token.
 
-## Converter outras fichas .xlsx
-
-```
-pip install openpyxl
-python3 ferramentas/importar_xlsx.py OutraFicha.xlsx > personagem.json
-```
-Depois use o mesmo macro, trocando o caminho do JSON.
-
 ## Estrutura
 
 ```
@@ -59,16 +69,22 @@ module/                  código (modelos de dados, fichas, rolagens)
 templates/               ficha do personagem e do item (Handlebars)
 styles/lotm.css     visual (cores da planilha)
 lang/pt-BR.json         textos
-exemplos/                Ermest Willingham + macro de importação
-ferramentas/             conversor de planilha
+exemplos/                Ermest Willingham (JSON para importar)
+ferramentas/             teste do importador de .xlsx
 ```
 
 ## Retrato e token
 
 - Clique no retrato da ficha: abre uma janela onde você pode **colar uma imagem com Ctrl+V** (da internet ou de qualquer programa),
   **arrastar** um arquivo ou **escolher um arquivo** no seletor do próprio Foundry (com pastas e envio de imagens), e depois clicar em **Aplicar**. Fora dessa janela, o Ctrl+V não faz nada.
-- Imagem colada ou arrastada é salva em `worlds/<seu mundo>/personagens/` como `<nome da ficha>.<extensão>` (espaços viram `_`). Um arquivo escolhido no seletor continua onde está.
-- O token é gerado sozinho: o retrato é recortado no círculo da moldura steampunk (`assets/borda-token.png`) e salvo como
-  `<nome da ficha>_token_<hora>.png` (a hora no nome evita que o Foundry/navegador mostre o token antigo em cache), que passa a ser o token padrão do personagem e também é aplicado aos tokens vinculados já colocados nas cenas.
+- A prévia mostra o token já com a moldura: **arraste a imagem** para posicionar o rosto no círculo e use a
+  **roda do mouse** ou a barra de **zoom** para aproximar ou afastar. O botão de setas restaura a posição.
+- Imagem colada ou arrastada é salva em `worlds/<seu mundo>/personagens/` como `<nome da ficha>_<hora>.<extensão>`.
+  Um arquivo escolhido no seletor continua onde está.
+- O token é recortado no círculo da moldura steampunk (`assets/borda-token.png`) com o ajuste escolhido e salvo como
+  `<nome da ficha>_token_<hora>.png` (a hora no nome evita imagem antiga em cache). Ele passa a ser o token padrão do
+  personagem e também é aplicado aos tokens vinculados já colocados nas cenas.
+- Só o Mestre pode criar pastas no Foundry: a pasta `personagens` é criada quando o Mestre abre o mundo. Se ela ainda
+  não existir quando um jogador trocar a imagem, os arquivos vão para a pasta do mundo.
 - Precisa da permissão de enviar arquivos (jogadores "Confiáveis" ou acima, por padrão).
 - Cada troca de imagem gera um arquivo de token novo; os antigos ficam na pasta e podem ser apagados pelo seletor de arquivos.
