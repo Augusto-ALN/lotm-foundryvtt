@@ -1,0 +1,5 @@
+<nav class="aug-abas tabs" data-group="primary">
+  {{#each tabs}}
+    <a class="{{cssClass}}" data-action="tab" data-group="{{group}}" data-tab="{{id}}">{{#if icon}}<i class="{{icon}}"></i> {{/if}}{{localize label}}</a>
+  {{/each}}
+</nav>

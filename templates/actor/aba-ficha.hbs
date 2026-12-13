@@ -1,0 +1,118 @@
+<section class="tab aba-ficha {{tab.cssClass}}" data-tab="ficha" data-group="primary">
+
+  {{!-- Faixa superior: atributos, sanidade/vontade, status/idiomas, carteira --}}
+  <div class="faixa-topo">
+
+    <div class="aug-bloco bloco-atributos">
+      <h3><i class="fa-solid fa-hand-fist"></i> {{localize "AUG.Atributos.titulo"}}</h3>
+      <div class="atributos-linha">
+        {{#each atributos}}
+          <div class="atributo">
+            <a class="rotulo" data-action="rollAtributo" data-atributo="{{key}}" title="{{localize 'AUG.Itens.rolar'}}">{{label}}</a>
+            <input type="number" name="system.atributos.{{key}}.value" value="{{value}}" min="0">
+            <span class="mod">{{signed mod}}</span>
+          </div>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="aug-bloco bloco-sanidade">
+      <h3><i class="fa-solid fa-brain"></i> {{localize "AUG.Sanidade"}}</h3>
+      <div class="sanidade">
+        <div class="campo">
+          <label>{{localize "AUG.Sanidade"}}</label>
+          <input type="number" name="system.sanidade" value="{{system.sanidade}}" min="0">
+        </div>
+        <div class="campo">
+          <label>{{localize "AUG.Vontade"}}</label>
+          <a class="vontade" data-action="rollVontade" title="{{localize 'AUG.Itens.rolar'}}">{{system.vontade}}</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="aug-bloco bloco-carteira carteira">
+      <h3><i class="fa-solid fa-coins"></i> {{localize "AUG.Carteira.titulo"}}</h3>
+      <div class="linha-carteira">
+        <label><i class="fa-solid fa-sterling-sign"></i> {{localize "AUG.Carteira.libras"}}</label>
+        <input type="number" name="system.carteira.libras" value="{{system.carteira.libras}}" min="0">
+      </div>
+      <div class="linha-carteira">
+        <label><i class="fa-solid fa-coins"></i> {{localize "AUG.Carteira.xelins"}}</label>
+        <input type="number" name="system.carteira.xelins" value="{{system.carteira.xelins}}" min="0">
+      </div>
+      <div class="linha-carteira">
+        <label><i class="fa-solid fa-circle-dot"></i> {{localize "AUG.Carteira.cents"}}</label>
+        <input type="number" name="system.carteira.cents" value="{{system.carteira.cents}}" min="0">
+      </div>
+    </div>
+
+    <div class="aug-bloco bloco-status">
+      <h3><i class="fa-solid fa-heart-pulse"></i> {{localize "AUG.Status"}}</h3>
+      <input type="text" name="system.status" value="{{system.status}}">
+      <h3 class="sub"><i class="fa-solid fa-language"></i> {{localize "AUG.Idiomas"}}</h3>
+      <textarea name="system.idiomas" rows="3">{{system.idiomas}}</textarea>
+    </div>
+
+  </div>
+
+  {{!-- Perícias em largura total --}}
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-list-check"></i> {{localize "AUG.Pericias.titulo"}}</h3>
+    <table class="pericias">
+      <colgroup>
+        <col class="c-nome"><col class="c-atr"><col class="c-num"><col class="c-num">
+        <col class="c-tipo"><col class="c-num"><col class="c-num"><col class="c-num"><col class="c-acoes">
+      </colgroup>
+      <thead>
+        <tr>
+          <th class="nome">{{localize "AUG.Pericias.nome"}}</th>
+          <th>{{localize "AUG.Pericias.atributo"}}</th>
+          <th>{{localize "AUG.Pericias.bonus"}}</th>
+          <th>{{localize "AUG.Pericias.ks"}}</th>
+          <th>{{localize "AUG.Pericias.tipo"}}</th>
+          <th>{{localize "AUG.Pericias.pontos"}}</th>
+          <th>{{localize "AUG.Pericias.rank"}}</th>
+          <th>{{localize "AUG.Pericias.mod"}}</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each pericias}}
+          <tr data-item-id="{{id}}">
+            <td class="nome"><a data-action="rollPericia" title="{{localize 'AUG.Itens.rolar'}}">{{name}}</a></td>
+            <td>
+              <select data-item-field="system.atributo">
+                {{selectOptions @root.config.atributosOpcoes selected=system.atributo localize=true}}
+              </select>
+            </td>
+            <td><input type="number" data-item-field="system.bonus" value="{{system.bonus}}"></td>
+            <td class="calc">{{signed system.ks}}</td>
+            <td>
+              <select data-item-field="system.tipo">
+                {{selectOptions @root.config.tiposPericia selected=system.tipo localize=true}}
+              </select>
+            </td>
+            <td><input type="number" data-item-field="system.pontos" value="{{system.pontos}}" min="0"></td>
+            <td class="calc">{{system.rank}}</td>
+            <td class="mod"><a data-action="rollPericia" title="{{localize 'AUG.Itens.rolar'}}">{{signed system.mod}}</a></td>
+            <td class="acoes">
+              <a data-action="editarItem" title="{{localize 'AUG.Itens.editar'}}"><i class="fa-solid fa-pen-to-square"></i></a>
+              <a data-action="apagarItem" title="{{localize 'AUG.Itens.apagar'}}"><i class="fa-solid fa-trash"></i></a>
+            </td>
+          </tr>
+        {{/each}}
+      </tbody>
+      <tfoot>
+        <tr>
+          <td class="nome">{{localize "AUG.Pericias.total"}}</td>
+          <td colspan="4"></td>
+          <td class="calc">{{totalSP}}</td>
+          <td colspan="3"></td>
+        </tr>
+      </tfoot>
+    </table>
+    <button type="button" class="adicionar" data-action="criarItem" data-type="pericia">
+      <i class="fa-solid fa-plus"></i> {{localize "AUG.Pericias.adicionar"}}
+    </button>
+  </div>
+</section>

@@ -1,0 +1,95 @@
+<div class="aug-item">
+  <header class="aug-item-cabecalho">
+    <img src="{{item.img}}" alt="{{item.name}}" data-edit="img" {{#if editable}}data-action="editarImagem"{{/if}}>
+    <input type="text" name="name" value="{{item.name}}" placeholder="{{localize 'AUG.Itens.nome'}}">
+  </header>
+
+  <section class="aug-item-corpo">
+
+    {{#if ehPericia}}
+      <div class="grade-campos">
+        <div class="campo">
+          <label>{{localize "AUG.Pericias.atributo"}}</label>
+          <select name="system.atributo">
+            {{selectOptions config.atributosOpcoes selected=system.atributo localize=true}}
+          </select>
+        </div>
+        <div class="campo">
+          <label>{{localize "AUG.Pericias.tipo"}}</label>
+          <select name="system.tipo">
+            {{selectOptions config.tiposPericia selected=system.tipo localize=true}}
+          </select>
+        </div>
+        <div class="campo">
+          <label>{{localize "AUG.Pericias.pontosLongo"}}</label>
+          <input type="number" name="system.pontos" value="{{system.pontos}}" min="0">
+        </div>
+        <div class="campo">
+          <label>{{localize "AUG.Pericias.bonusLongo"}}</label>
+          <input type="number" name="system.bonus" value="{{system.bonus}}">
+        </div>
+        <div class="campo">
+          <label>{{localize "AUG.Pericias.baseLongo"}}</label>
+          <input type="number" name="system.base" value="{{system.base}}">
+        </div>
+      </div>
+      <div class="resumo-calculo">
+        <span>{{localize "AUG.Pericias.ks"}}: <strong>{{signed system.ks}}</strong></span>
+        <span>{{localize "AUG.Pericias.rank"}}: <strong>{{system.rank}}</strong></span>
+        <span>{{localize "AUG.Pericias.mod"}}: <strong>{{signed system.mod}}</strong></span>
+      </div>
+    {{/if}}
+
+    {{#if ehArma}}
+      <div class="grade-campos">
+        <div class="campo">
+          <label>{{localize "AUG.Arma.dano"}}</label>
+          <input type="text" name="system.dano" value="{{system.dano}}" placeholder="2d6+2">
+        </div>
+        <div class="campo">
+          <label>{{localize "AUG.Arma.pericia"}}</label>
+          {{#if temPericiasDoDono}}
+            <select name="system.pericia">
+              {{selectOptions periciasDoDono selected=system.pericia blank=""}}
+            </select>
+          {{else}}
+            <input type="text" name="system.pericia" value="{{system.pericia}}">
+          {{/if}}
+        </div>
+        <div class="campo">
+          <label>{{localize "AUG.Arma.bonusAtaque"}}</label>
+          <input type="number" name="system.bonusAtaque" value="{{system.bonusAtaque}}">
+        </div>
+        <div class="campo">
+          <label>{{localize "AUG.Arma.carregadorAtual"}}</label>
+          <input type="number" name="system.carregador.value" value="{{system.carregador.value}}" min="0">
+        </div>
+        <div class="campo">
+          <label>{{localize "AUG.Arma.carregadorMax"}}</label>
+          <input type="number" name="system.carregador.max" value="{{system.carregador.max}}" min="0">
+        </div>
+      </div>
+    {{/if}}
+
+    {{#if ehEquipamento}}
+      <div class="grade-campos">
+        <div class="campo">
+          <label>{{localize "AUG.Equipamento.quantidade"}}</label>
+          <input type="number" name="system.quantidade" value="{{system.quantidade}}" min="0">
+        </div>
+      </div>
+    {{/if}}
+
+    {{#if ehPoder}}
+      <div class="grade-campos">
+        <div class="campo">
+          <label>{{localize "AUG.Poder.custo"}}</label>
+          <input type="number" name="system.custo" value="{{system.custo}}" min="0">
+        </div>
+      </div>
+    {{/if}}
+
+    <h3>{{localize "AUG.Itens.descricao"}}</h3>
+    {{> "systems/lotm/templates/partials/texto.hbs" campo=systemFields.descricao valor=system.descricao nome="system.descricao" enriched=descricaoEnriquecida}}
+  </section>
+</div>

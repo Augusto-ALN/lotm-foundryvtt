@@ -1,0 +1,88 @@
+{
+  "id": "lotm",
+  "title": "Lord of the Mysteries",
+  "description": "<p>Sistema de RPG <em>Lord of the Mysteries</em> baseado na planilha Ficha Aug: atributos, perícias com Skill Points, Vida, Espiritualidade, Sanidade e Vontade, carteira, inventário, poderes, background e anotações.</p>",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Ficha Aug"
+    }
+  ],
+  "esmodules": [
+    "module/lotm.mjs"
+  ],
+  "styles": [
+    "styles/lotm.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English (textos em português)",
+      "path": "lang/pt-BR.json"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "personagem": {
+        "htmlFields": [
+          "propriedades",
+          "inventario",
+          "background",
+          "poderes",
+          "anotacoes",
+          "lixeira",
+          "receitas"
+        ]
+      },
+      "npc": {
+        "htmlFields": [
+          "propriedades",
+          "inventario",
+          "background",
+          "poderes",
+          "anotacoes",
+          "lixeira",
+          "receitas"
+        ]
+      }
+    },
+    "Item": {
+      "pericia": {
+        "htmlFields": [
+          "descricao"
+        ]
+      },
+      "arma": {
+        "htmlFields": [
+          "descricao"
+        ]
+      },
+      "equipamento": {
+        "htmlFields": [
+          "descricao"
+        ]
+      },
+      "poder": {
+        "htmlFields": [
+          "descricao"
+        ]
+      }
+    }
+  },
+  "primaryTokenAttribute": "vida",
+  "secondaryTokenAttribute": "espiritualidade",
+  "grid": {
+    "distance": 1,
+    "units": "m"
+  },
+  "socket": false
+}

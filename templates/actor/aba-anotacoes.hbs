@@ -1,0 +1,10 @@
+<section class="tab aba-anotacoes {{tab.cssClass}}" data-tab="anotacoes" data-group="primary">
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-note-sticky"></i> {{localize "AUG.Anotacoes.titulo"}}</h3>
+    {{> "systems/lotm/templates/partials/texto.hbs" campo=systemFields.anotacoes valor=system.anotacoes nome="system.anotacoes" enriched=enriched.anotacoes}}
+  </div>
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-trash-can"></i> {{localize "AUG.Anotacoes.lixeira"}}</h3>
+    {{> "systems/lotm/templates/partials/texto.hbs" campo=systemFields.lixeira valor=system.lixeira nome="system.lixeira" enriched=enriched.lixeira}}
+  </div>
+</section>

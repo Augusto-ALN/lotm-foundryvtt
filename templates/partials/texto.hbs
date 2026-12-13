@@ -1,0 +1,7 @@
+<div class="aug-texto">
+  {{#if editable}}
+    {{formInput campo enriched=enriched value=valor name=nome toggled=true}}
+  {{else}}
+    <div class="editor-content">{{{enriched}}}</div>
+  {{/if}}
+</div>

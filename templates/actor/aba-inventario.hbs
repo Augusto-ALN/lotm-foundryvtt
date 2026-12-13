@@ -1,0 +1,80 @@
+<section class="tab aba-inventario {{tab.cssClass}}" data-tab="inventario" data-group="primary">
+
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-gun"></i> {{localize "AUG.Inventario.armas"}}</h3>
+    <table class="itens">
+      <thead>
+        <tr>
+          <th class="nome">{{localize "AUG.Itens.nome"}}</th>
+          <th>{{localize "AUG.Arma.pericia"}}</th>
+          <th>{{localize "AUG.Arma.dano"}}</th>
+          <th>{{localize "AUG.Arma.carregador"}}</th>
+          <th class="acoes"></th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each armas}}
+          <tr data-item-id="{{id}}">
+            <td class="nome"><a data-action="editarItem">{{name}}</a></td>
+            <td>{{system.pericia}}</td>
+            <td>{{system.dano}}</td>
+            <td>
+              {{#if system.carregador.max}}
+                <input type="number" data-item-field="system.carregador.value" value="{{system.carregador.value}}" min="0">
+                / {{system.carregador.max}}
+              {{else}}—{{/if}}
+            </td>
+            <td class="acoes">
+              <a data-action="atacar" title="{{localize 'AUG.Arma.atacar'}}"><i class="fa-solid fa-crosshairs"></i></a>
+              <a data-action="rolarDano" title="{{localize 'AUG.Arma.rolarDano'}}"><i class="fa-solid fa-burst"></i></a>
+              <a data-action="editarItem" title="{{localize 'AUG.Itens.editar'}}"><i class="fa-solid fa-pen-to-square"></i></a>
+              <a data-action="apagarItem" title="{{localize 'AUG.Itens.apagar'}}"><i class="fa-solid fa-trash"></i></a>
+            </td>
+          </tr>
+        {{/each}}
+      </tbody>
+    </table>
+    <button type="button" class="adicionar" data-action="criarItem" data-type="arma">
+      <i class="fa-solid fa-plus"></i> {{localize "AUG.Itens.novo.arma"}}
+    </button>
+  </div>
+
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-box-open"></i> {{localize "AUG.Inventario.equipamentos"}}</h3>
+    <table class="itens">
+      <thead>
+        <tr>
+          <th class="nome">{{localize "AUG.Itens.nome"}}</th>
+          <th>{{localize "AUG.Equipamento.quantidade"}}</th>
+          <th class="acoes"></th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each equipamentos}}
+          <tr data-item-id="{{id}}">
+            <td class="nome"><a data-action="editarItem">{{name}}</a></td>
+            <td><input type="number" data-item-field="system.quantidade" value="{{system.quantidade}}" min="0"></td>
+            <td class="acoes">
+              <a data-action="editarItem" title="{{localize 'AUG.Itens.editar'}}"><i class="fa-solid fa-pen-to-square"></i></a>
+              <a data-action="apagarItem" title="{{localize 'AUG.Itens.apagar'}}"><i class="fa-solid fa-trash"></i></a>
+            </td>
+          </tr>
+        {{/each}}
+      </tbody>
+    </table>
+    <button type="button" class="adicionar" data-action="criarItem" data-type="equipamento">
+      <i class="fa-solid fa-plus"></i> {{localize "AUG.Itens.novo.equipamento"}}
+    </button>
+  </div>
+
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-suitcase"></i> {{localize "AUG.Inventario.notas"}}</h3>
+    {{> "systems/lotm/templates/partials/texto.hbs" campo=systemFields.inventario valor=system.inventario nome="system.inventario" enriched=enriched.inventario}}
+  </div>
+
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-house"></i> {{localize "AUG.Inventario.propriedades"}}</h3>
+    {{> "systems/lotm/templates/partials/texto.hbs" campo=systemFields.propriedades valor=system.propriedades nome="system.propriedades" enriched=enriched.propriedades}}
+  </div>
+
+</section>

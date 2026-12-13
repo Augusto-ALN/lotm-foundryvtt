@@ -1,0 +1,165 @@
+{
+  "TYPES": {
+    "Actor": {
+      "personagem": "Personagem",
+      "npc": "NPC"
+    },
+    "Item": {
+      "pericia": "Perícia",
+      "arma": "Arma",
+      "equipamento": "Equipamento",
+      "poder": "Poder"
+    }
+  },
+  "AUG": {
+    "Folhas": {
+      "personagem": "Lord of the Mysteries",
+      "item": "Item (Lord of the Mysteries)"
+    },
+    "Abas": {
+      "ficha": "Ficha",
+      "inventario": "Inventário",
+      "poderes": "Poderes e Receitas",
+      "background": "Background",
+      "anotacoes": "Anotações"
+    },
+    "Cabecalho": {
+      "nome": "Nome",
+      "profissao": "Profissão",
+      "idade": "Idade",
+      "nivel": "Nível",
+      "inspiracao": "Inspiração",
+      "vida": "Vida",
+      "vidaAtual": "Vida Atual",
+      "vidaMax": "Vida Máxima",
+      "espiritualidade": "Espiritualidade"
+    },
+    "Atributos": {
+      "titulo": "Atributos",
+      "nenhum": "Nenhum",
+      "for": {
+        "abrev": "FOR",
+        "nome": "Força"
+      },
+      "des": {
+        "abrev": "DES",
+        "nome": "Destreza"
+      },
+      "con": {
+        "abrev": "CON",
+        "nome": "Constituição"
+      },
+      "int": {
+        "abrev": "INT",
+        "nome": "Inteligência"
+      },
+      "sab": {
+        "abrev": "SAB",
+        "nome": "Sabedoria"
+      },
+      "car": {
+        "abrev": "CAR",
+        "nome": "Carisma"
+      }
+    },
+    "Pericias": {
+      "titulo": "Perícias",
+      "nome": "Perícia",
+      "atributo": "Atr",
+      "bonus": "Bônus",
+      "ks": "Base",
+      "tipo": "Tipo",
+      "pontos": "PP",
+      "rank": "Grau",
+      "mod": "Mod",
+      "total": "Total de Pontos de Perícia",
+      "adicionar": "Adicionar perícia",
+      "pontosLongo": "Pontos de Perícia gastos (PP)",
+      "bonusLongo": "Bônus no valor base",
+      "baseLongo": "Valor fixo no teste (ex.: +10 da Esquiva)",
+      "tipos": {
+        "core": "Core",
+        "secundaria": "Não-Core"
+      }
+    },
+    "Sanidade": "Sanidade",
+    "Vontade": "Vontade",
+    "Status": "Condição",
+    "Idiomas": "Idiomas",
+    "Carteira": {
+      "titulo": "Carteira",
+      "libras": "Libras",
+      "xelins": "Xelins",
+      "cents": "Centavos"
+    },
+    "Inventario": {
+      "armas": "Armas",
+      "equipamentos": "Equipamentos",
+      "notas": "Anotações do Inventário",
+      "propriedades": "Propriedades"
+    },
+    "Poderes": {
+      "titulo": "Poderes e Rituais",
+      "notas": "Anotações de Poderes",
+      "receitas": "Receitas Desbloqueadas"
+    },
+    "Background": {
+      "titulo": "Background"
+    },
+    "Anotacoes": {
+      "titulo": "Anotações",
+      "lixeira": "Rascunhos"
+    },
+    "Itens": {
+      "nome": "Nome",
+      "descricao": "Descrição",
+      "rolar": "Rolar",
+      "editar": "Editar",
+      "apagar": "Apagar",
+      "novo": {
+        "pericia": "Nova perícia",
+        "arma": "Nova arma",
+        "equipamento": "Novo item",
+        "poder": "Novo poder"
+      }
+    },
+    "Arma": {
+      "dano": "Dano",
+      "pericia": "Perícia de ataque",
+      "bonusAtaque": "Bônus de ataque",
+      "carregador": "Carregador",
+      "carregadorAtual": "Munição atual",
+      "carregadorMax": "Capacidade do carregador",
+      "atacar": "Atacar",
+      "rolarDano": "Rolar dano",
+      "semMunicao": "{nome} está sem munição.",
+      "semDano": "{nome} não tem fórmula de dano.",
+      "danoInvalido": "Fórmula de dano inválida: {formula}"
+    },
+    "Equipamento": {
+      "quantidade": "Quantidade"
+    },
+    "Poder": {
+      "custo": "Custo de Espiritualidade",
+      "usar": "Usar poder",
+      "semEspiritualidade": "Espiritualidade insuficiente para usar {nome} (custo {custo})."
+    },
+    "Apagar": {
+      "titulo": "Apagar item",
+      "confirma": "Apagar \"{nome}\"? Esta ação não pode ser desfeita."
+    },
+    "Retrato": {
+      "dica": "Clique para trocar a imagem",
+      "sucesso": "Imagem e token de {nome} atualizados.",
+      "semPermissao": "Você não tem permissão para enviar arquivos neste mundo.",
+      "falha": "Não foi possível usar a imagem colada.",
+      "titulo": "Imagem do personagem",
+      "zona": "Clique aqui e pressione Ctrl+V para colar uma imagem copiada",
+      "arrastar": "Ou arraste uma imagem para cá",
+      "ou": "ou",
+      "escolher": "Escolher arquivo",
+      "aplicar": "Aplicar",
+      "cancelar": "Cancelar"
+    }
+  }
+}

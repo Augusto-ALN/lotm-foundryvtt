@@ -1,0 +1,214 @@
+/* Ficha Aug — paleta tirada da planilha (marrom #50200C, vinho #8D281E, cinzas) */
+
+.lotm {
+  --aug-marrom: #50200c;
+  --aug-vinho: #8d281e;
+  --aug-carteira: #543f37;
+  --aug-cinza: #dddddd;
+  --aug-cinza-claro: #eeeeee;
+  --aug-papel: #f3eee8;
+  --aug-texto: #1b1b1b;
+}
+
+.lotm .window-content {
+  background: var(--aug-papel);
+  color: var(--aug-texto);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  overflow: hidden;
+}
+
+.lotm input[type="text"],
+.lotm input[type="number"],
+.lotm select,
+.lotm textarea {
+  background: var(--aug-cinza-claro);
+  color: var(--aug-texto);
+  border: 1px solid #b9b0a8;
+  border-radius: 2px;
+}
+.lotm input[type="number"] { text-align: center; }
+.lotm a { color: inherit; cursor: pointer; }
+.lotm label { font-weight: bold; font-size: 11px; }
+
+/* ---- Cabeçalho ---- */
+.lotm .aug-cabecalho {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+  background: var(--aug-marrom);
+  color: #fff;
+  padding: 8px;
+  border-radius: 3px;
+  flex: 0 0 auto;
+}
+.lotm .aug-retrato {
+  width: 84px; height: 84px; object-fit: cover; border: 2px solid #fff; border-radius: 3px; cursor: pointer;
+}
+.lotm .aug-identidade { display: flex; flex-wrap: wrap; gap: 6px 8px; flex: 1; align-content: flex-start; }
+.lotm .aug-identidade .campo { display: flex; flex-direction: column; gap: 2px; }
+.lotm .campo-nome { flex: 1 1 100%; }
+.lotm .campo-prof { flex: 1 1 160px; }
+.lotm .campo-peq { width: 72px; }
+.lotm .aug-cabecalho label { color: #fff; }
+.lotm .aug-recursos { display: flex; flex-direction: column; gap: 6px; width: 170px; }
+.lotm .recurso label { display: block; }
+.lotm .recurso .par { display: flex; align-items: center; gap: 4px; }
+.lotm .recurso input { width: 56px; font-size: 16px; }
+.lotm .barra { height: 6px; background: rgba(255, 255, 255, .25); border-radius: 3px; overflow: hidden; margin-top: 2px; }
+.lotm .barra span { display: block; height: 100%; }
+.lotm .recurso-vida .barra span { background: #d8453a; }
+.lotm .recurso-esp .barra span { background: #5aa9e6; }
+
+/* ---- Abas ---- */
+.lotm .aug-abas {
+  display: flex; gap: 2px; flex: 0 0 auto; border-bottom: 3px solid var(--aug-marrom);
+}
+.lotm .aug-abas a {
+  padding: 5px 14px; background: var(--aug-cinza); color: var(--aug-texto);
+  border-radius: 3px 3px 0 0; font-weight: bold; text-decoration: none;
+}
+.lotm .aug-abas a.active { background: var(--aug-marrom); color: #fff; }
+
+.lotm .tab { display: none; }
+.lotm .tab.active { display: block; flex: 1 1 auto; min-height: 0; overflow-y: auto; padding-right: 2px; }
+
+/* ---- Blocos ---- */
+.lotm .aug-bloco { margin-bottom: 8px; }
+.lotm .aug-bloco h3 {
+  margin: 0; padding: 3px 8px; background: var(--aug-marrom); color: #fff;
+  font-size: 12px; border: 0; border-radius: 2px 2px 0 0;
+}
+.lotm .aug-bloco > input[type="text"],
+.lotm .aug-bloco > textarea { width: 100%; box-sizing: border-box; }
+
+
+
+/* ---- Atributos ---- */
+.lotm .atributo { display: flex; align-items: center; gap: 4px; margin-top: 3px; }
+.lotm .atributo .rotulo {
+  background: var(--aug-marrom); color: #fff; font-weight: bold; text-align: center;
+  width: 44px; padding: 4px 0; border-radius: 2px; text-decoration: none;
+}
+.lotm .atributo input { width: 46px; font-size: 15px; }
+.lotm .atributo .mod { font-weight: bold; min-width: 28px; text-align: center; }
+
+.lotm .carteira h3 { background: var(--aug-carteira); }
+.lotm .linha-carteira { display: flex; align-items: center; justify-content: space-between; margin-top: 3px; }
+.lotm .linha-carteira input { width: 74px; }
+
+/* ---- Sanidade / Vontade ---- */
+.lotm .sanidade { display: flex; gap: 8px; margin-top: 4px; }
+.lotm .sanidade .campo { display: flex; flex-direction: column; align-items: center; gap: 2px; flex: 1; }
+.lotm .sanidade input { width: 62px; font-size: 18px; }
+.lotm .vontade {
+  display: block; width: 62px; text-align: center; font-size: 18px; padding: 3px 0;
+  background: var(--aug-cinza); border: 1px solid #b9b0a8; border-radius: 2px; font-weight: bold;
+}
+
+/* ---- Tabelas ---- */
+.lotm table { width: 100%; border-collapse: collapse; }
+.lotm thead th {
+  background: var(--aug-marrom); color: #fff; font-size: 11px; padding: 3px 4px; text-align: center;
+}
+.lotm td { padding: 2px 3px; text-align: center; border-bottom: 1px solid #d6cdc4; }
+.lotm td.nome, .lotm th.nome { text-align: left; }
+.lotm table.pericias td.nome { background: var(--aug-vinho); color: #fff; font-weight: bold; padding-left: 6px; }
+.lotm table.pericias td.nome a { color: #fff; }
+.lotm table.pericias tfoot td.nome { background: var(--aug-marrom); }
+.lotm table.pericias select { width: 70px; font-size: 11px; padding: 0; }
+.lotm table.pericias input { width: 40px; }
+.lotm td.calc { background: var(--aug-cinza-claro); font-weight: bold; }
+.lotm td.mod a { display: block; font-weight: bold; font-size: 14px; background: var(--aug-cinza); border-radius: 2px; padding: 1px 0; }
+.lotm td.mod a:hover, .lotm .vontade:hover, .lotm .atributo .rotulo:hover { filter: brightness(1.15); }
+.lotm td.acoes, .lotm th.acoes { width: 68px; white-space: nowrap; }
+.lotm td.acoes a { margin: 0 3px; }
+.lotm table.itens input { width: 52px; }
+
+.lotm button.adicionar {
+  margin-top: 4px; width: auto; padding: 2px 10px; line-height: 1.6;
+  background: var(--aug-cinza); color: var(--aug-texto); border: 1px solid #b9b0a8;
+}
+
+/* ---- Campos de texto rico ---- */
+.lotm .aug-texto { background: #fff; border: 1px solid #c9c0b8; min-height: 140px; color: var(--aug-texto); }
+.lotm .aug-texto prose-mirror { min-height: 140px; color: var(--aug-texto); }
+.lotm .aug-texto .editor-content { padding: 4px 8px; min-height: 130px; color: var(--aug-texto); }
+.lotm .aug-texto .editor-content p { margin: 0 0 .6em; }
+
+/* ---- Ficha de item ---- */
+.lotm-item .aug-item-cabecalho { display: flex; gap: 8px; align-items: center; background: var(--aug-marrom); padding: 8px; border-radius: 3px; }
+.lotm-item .aug-item-cabecalho img { width: 56px; height: 56px; border: 2px solid #fff; border-radius: 3px; cursor: pointer; }
+.lotm-item .aug-item-cabecalho input { flex: 1; font-size: 18px; }
+.lotm-item .aug-item-corpo h3 { margin: 8px 0 2px; padding: 3px 8px; background: var(--aug-marrom); color: #fff; font-size: 12px; border: 0; }
+.lotm-item .grade-campos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 10px; margin-top: 8px; }
+.lotm-item .grade-campos .campo { display: flex; flex-direction: column; gap: 2px; }
+.lotm-item .resumo-calculo { display: flex; gap: 16px; margin: 8px 0; padding: 4px 8px; background: var(--aug-cinza); border-radius: 2px; }
+
+/* ---- Chat ---- */
+.aug-chat-poder h3 { margin: 0 0 2px; border: 0; }
+
+/* ===== Ajustes de layout (v2): sem sobreposição ===== */
+.lotm .window-content { min-width: 0; }
+.lotm * { box-sizing: border-box; }
+.lotm label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lotm .aug-bloco h3 i, .lotm .aug-abas a i, .lotm .recurso label i, .lotm .linha-carteira label i { margin-right: 4px; opacity: .9; }
+
+/* cabeçalho */
+.lotm .aug-cabecalho { flex-wrap: wrap; }
+.lotm .aug-identidade { min-width: 300px; }
+.lotm .aug-recursos { flex: 0 0 170px; }
+
+/* abas */
+.lotm .aug-abas { flex-wrap: wrap; }
+.lotm .aug-abas a { padding: 5px 12px; font-size: 13px; white-space: nowrap; }
+
+/* faixa superior da aba Ficha */
+.lotm .faixa-topo { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; margin-bottom: 8px; }
+.lotm .faixa-topo .aug-bloco { margin: 0; }
+.lotm .bloco-atributos { flex: 1 1 340px; }
+.lotm .bloco-sanidade { flex: 0 0 150px; }
+.lotm .bloco-carteira { flex: 0 0 170px; }
+.lotm .bloco-status { flex: 1 1 200px; }
+.lotm .bloco-status h3.sub { margin-top: 6px; }
+.lotm .bloco-status input, .lotm .bloco-status textarea { width: 100%; }
+.lotm .bloco-status textarea { resize: vertical; }
+
+.lotm .atributos-linha { display: flex; gap: 6px; margin-top: 4px; }
+.lotm .atributo { flex: 1 1 0; min-width: 44px; flex-direction: column; margin: 0; gap: 2px; }
+.lotm .atributo .rotulo { width: 100%; }
+.lotm .atributo input { width: 100%; }
+.lotm .atributo .mod { min-width: 0; }
+
+.lotm .linha-carteira label { flex: 1; min-width: 0; }
+.lotm .linha-carteira input { width: 70px; flex: 0 0 70px; }
+.lotm .sanidade .campo { min-width: 0; }
+
+/* tabela de perícias */
+.lotm table.pericias { table-layout: fixed; }
+.lotm table.pericias col.c-nome { width: auto; }
+.lotm table.pericias col.c-atr { width: 72px; }
+.lotm table.pericias col.c-num { width: 52px; }
+.lotm table.pericias col.c-tipo { width: 96px; }
+.lotm table.pericias col.c-acoes { width: 54px; }
+.lotm table.pericias td, .lotm table.pericias th { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lotm table.pericias select { width: 100%; max-width: 100%; }
+.lotm table.pericias input { width: 100%; }
+.lotm table.itens { table-layout: auto; }
+
+.lotm .aug-retrato:focus { outline: 2px solid #5aa9e6; }
+
+/* ---- Janela de imagem ---- */
+.lotm-dialogo .lotm-colar { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.lotm-dialogo .zona {
+  width: 100%; min-height: 220px; display: flex; align-items: center; justify-content: center; text-align: center;
+  border: 2px dashed #8d281e; border-radius: 6px; background: rgba(80, 32, 12, .08); cursor: pointer; padding: 10px;
+}
+.lotm-dialogo .zona:focus, .lotm-dialogo .zona.sobre { outline: none; border-style: solid; background: rgba(80, 32, 12, .18); }
+.lotm-dialogo .zona i { font-size: 36px; color: #8d281e; }
+.lotm-dialogo .zona p { margin: 6px 0 2px; font-weight: bold; }
+.lotm-dialogo .zona .previa { max-width: 100%; max-height: 260px; border-radius: 4px; }
+.lotm-dialogo .ou { font-size: 12px; opacity: .7; }
+.lotm-dialogo .escolher { width: auto; padding: 4px 16px; }

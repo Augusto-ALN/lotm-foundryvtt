@@ -1,0 +1,42 @@
+<section class="tab aba-poderes {{tab.cssClass}}" data-tab="poderes" data-group="primary">
+
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-wand-sparkles"></i> {{localize "AUG.Poderes.titulo"}}</h3>
+    <table class="itens">
+      <thead>
+        <tr>
+          <th class="nome">{{localize "AUG.Itens.nome"}}</th>
+          <th>{{localize "AUG.Poder.custo"}}</th>
+          <th class="acoes"></th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each poderesItens}}
+          <tr data-item-id="{{id}}">
+            <td class="nome"><a data-action="editarItem">{{name}}</a></td>
+            <td>{{system.custo}}</td>
+            <td class="acoes">
+              <a data-action="usarPoder" title="{{localize 'AUG.Poder.usar'}}"><i class="fa-solid fa-wand-sparkles"></i></a>
+              <a data-action="editarItem" title="{{localize 'AUG.Itens.editar'}}"><i class="fa-solid fa-pen-to-square"></i></a>
+              <a data-action="apagarItem" title="{{localize 'AUG.Itens.apagar'}}"><i class="fa-solid fa-trash"></i></a>
+            </td>
+          </tr>
+        {{/each}}
+      </tbody>
+    </table>
+    <button type="button" class="adicionar" data-action="criarItem" data-type="poder">
+      <i class="fa-solid fa-plus"></i> {{localize "AUG.Itens.novo.poder"}}
+    </button>
+  </div>
+
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-book-skull"></i> {{localize "AUG.Poderes.notas"}}</h3>
+    {{> "systems/lotm/templates/partials/texto.hbs" campo=systemFields.poderes valor=system.poderes nome="system.poderes" enriched=enriched.poderes}}
+  </div>
+
+  <div class="aug-bloco">
+    <h3><i class="fa-solid fa-flask"></i> {{localize "AUG.Poderes.receitas"}}</h3>
+    {{> "systems/lotm/templates/partials/texto.hbs" campo=systemFields.receitas valor=system.receitas nome="system.receitas" enriched=enriched.receitas}}
+  </div>
+
+</section>

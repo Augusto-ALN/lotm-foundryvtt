@@ -1,0 +1,480 @@
+{
+  "name": "Ermest Willingham",
+  "type": "personagem",
+  "system": {
+    "profissao": "Espectador",
+    "idade": 22,
+    "nivel": 3,
+    "inspiracao": 1,
+    "vida": {
+      "value": 0,
+      "max": 11
+    },
+    "espiritualidade": {
+      "value": 4,
+      "max": 10
+    },
+    "sanidade": 58,
+    "atributos": {
+      "for": {
+        "value": 8
+      },
+      "des": {
+        "value": 18
+      },
+      "con": {
+        "value": 12
+      },
+      "int": {
+        "value": 11
+      },
+      "sab": {
+        "value": 14
+      },
+      "car": {
+        "value": 17
+      }
+    },
+    "status": "Normal",
+    "idiomas": "Leonês\nEstoviano",
+    "carteira": {
+      "libras": 3471,
+      "xelins": 113,
+      "cents": 10
+    },
+    "propriedades": "<p>Casa mini mansão no arquiélago de Rorsted<br>10 - Libras a semana<br>Mordomo Tomaz<br>Assistente mordomo Dalia<br>Zelador Julius<br>Cozinheiro Artov</p><p>12 - Libras a semana carroça</p><p>-Cafezinho em “Minsk street 25” RMM: 50L;(Empregados:<br>Igor Ivanov [contador/ Estoque]<br>Lili Fields [Cozinha]<br>Lola &amp;) Joene Martin [Garçonetes]<br>Linda [Caixa / Garçonetes]<br>Marie Gregson [Bartender];)<br>-Empregada Alexandra Ivanov [17X/Semana];<br>-Irmã Annie Willingham [3L’5/Mês];<br>-Aluga residencia em: Longland Street 17 [1L’2X/Semana] Locatario:”Arnold Evenhawk” Vizinho Longland Street 15;</p>",
+    "inventario": "<p>*2Ternos, camiseta, colete, Gravata, Calças Sociais, Meia Cartola e Sapatos [Qualidade mediana];<br>Relogio de bolso com corrente [Prata com o Brasão do reino &quot;era de seu pai&quot;];<br>Roupas de qualidade inferior [Semelhantes as de um trabalhador Fabril];<br>Conjuntos de ternos caros.<br>Bisturi de Igor</p><p>Livro sobre ervas e plantas.</p><p>1 bolinha de chumbo.</p><p>Mascara do palhaço (+8 atletics e acrobatics +4 CA).</p><p>Amuleto da Lua (Me permite fazer poções mas me deixa zuado pro sol)<br>Relógio do hipnotista (Castar Suggestion mas da dor de cabeça)</p><p>41 Balas normais<br>1 Bala escura<br>61 balas de ouro<br>20 balas de prata</p><p>Revolver [6] 2d6+2 Dano<br>Revolver+1 [6] 2d6+3 Dano 35LB<br>AK-47 [40] 4d6+4<br>3X pentes de 40 de AK-47</p><p>Algemas</p><p>4 amuletos de exorcismo.<br>4 amuletos de benção.<br>4 amuletos de incirerar.</p><p>Carta de recomendação da igreja do deus do sol (Permite comercio livre)</p><p>Carta de recomendação para a igreja do deus do maquinario (Permite informação)</p><p>Adaga +1 Com uma joia vermelha no cabo. 150LB</p><p>Bainha envenenada (2 aplicações) 1d6 dano CD 15 aumenta em +3 pra cada instancia de critico e paralisa.</p><p>Jogo de cartas.</p><p>Livro com ritos proibidos de um vampiro.</p><p>Vinho da incasiabilidade (Te deixa tarado por agua, necessidade insaciavel).</p><p>Moeda estranha econtrada junto a uma carta com selo real roxo, possui uma coroa engravada nela.</p><p>2 garrafas com um forte sedativo natural de Papoula.</p><p>1 amuletos azulados (Respirar debaixo da agua) 1 gasto</p><p>1 amuletos verdes (Melhora equilibrio pra caralho) 1 gasto</p><p>Vaso mágico da espionagem (Posso oferecer rosas do vaso para conseguir espionar por elas).</p><p>Chave da casa no arquipélago de Rorsted.</p>",
+    "background": "<p>Ermest é o filho mais velho de Jamie Willingham e Anastasia. Nasceu e cresceu em Longland Street e, desde pequeno adimirava o pai por sua lealdade à coroa e, por sua patente de Sargento Ermes, brincava com o chapéu de seu pai egostava de jogar bola com os filhos dos Evenhawk.<br>Aos 5 anos de idade, sua mãe morreu no parto de sua irmã Annie o que fez com que Ermest se tornasse uma criança muito empenhada em ajudar seu pai para que ele tivesse o minimo de trabalho o possível em casa e, pudesse se empenhar em ser um bom sargento. Ermest foi uma criança educada e um adolescente responsavel principalmente durante a guerra pelas colonias do sul do reino de Loen em que, seu pai teve de servir;<br>Desde os 12 Anos o Jovem apenas se comunicava com seu pai atravez de cartas até que quando fez 16 anos recebeu uma carta do exercito com a noticia da morte de seu pai . A carta disia que seu pai morreu em batalha lutando pela coroa, soldado que entregou-a para o joven, também lhe entregou à indenisação de 12mil Libras.<br>Com esse dinheiro Ermest comprou um comercio em uma região central de Constant City e, abriu um café destinado à alta sociedade.<br>Ermest ama e sempre cuidou de sua irmã e faz com que ela se empenhe em seus estudos, tinha o hábito de toda a noite beber uma dose de uisque escondido antes de ir dormir, sempre ajudou os menos favorecidos (todos o empregados do café sofreram descriminação ou são da classe baixa) e, nuca pensou em amor porque não tem tempo para essas bobagens.</p>",
+    "poderes": "<p>Analise de linguagem corporal (sou metaforando)</p><p>Eu enxergo melhor.</p><p>Magia Ritualistica {</p><p>Barreira espiritual</p><p>Familiar (A mão direita do relógio, filho do tempo, abel)</p><p>4 espiritualidade - Projeção astral dos mortos (Falar com mortos de DnD) (O uso de óleos como incenso pode ajudar na projeção astral dos mortos.) Limpar a essencia também.</p><p>5 espiritualidade -  Ritual para purificação de mortos vivos (Precisa de um amuleto do deus do sol dourado) (precisa prender o zumbi e 30 peças de ouro) Fazer uma reza em nosso próprio nome e uma vela.</p><p>2 espiritualidade por turno - RItual de corporização de espiritos (dar uma forma fisica a espiritos para permitir bater neles) 3 Turnos e um amuleto do deus do sol.</p><p>}</p><p>Agora eu tenho um IP(A Testemunha Entre Aplausos, O Mestre de Picadeiro, O Observador da Plateia, O Sobrevivente por Acaso, A Sombra sob as Luzes.) Item  = Garrafa de Whisky</p><p>IP do Muniz (A que está espiando, a reveladora de segredos, a investigadora absoluta, a passageira, a de outro mundo.) Item = Bolinha de chumbo.</p>",
+    "anotacoes": "<p>Preparei uma reza braba pra adão.</p><p>Adão, cujo nome apenas ouso pronunciar,<br>Tu, que és uma força além do que posso entender,<br>Eu te invoco na minha ignorância e na minha busca,<br>Pois sinto que teu poder está presente no invisível ao meu redor.</p><p>Eu sou um iniciante, pequeno diante do vasto desconhecido,<br>Mas confio que teu nome carrega a sabedoria que busco,<br>Guia-me, ó Adão, através dos mistérios que não posso desvendar,<br>Concede-me um vislumbre da verdade e a força para seguir adiante.</p><p>Eu ofereço minha humildade e meu desejo de aprender,<br>Que tua vontade, oculta e insondável,<br>Me mostre o caminho que ainda não compreendo.</p><p>Em teu nome, Adão, eu faço este pedido,<br>Na esperança de que meu chamado alcance teus ouvidos,<br>Peço auxílio à colocar um ser espiritual ao meu serviço,<br>Uma criatura astuta, que possa se comunicar, para me proteger e coletar informações.</p><p>VI a lucy olhar pro navio e depois pro nada e arregalar os olhos, ela parece ser afetada por algum tipo de visão</p>",
+    "lixeira": "",
+    "receitas": "<p>Sequência 9 do caminho do espectador</p><p>Sequência 8 do caminho do espectador (Telepata)<br>Principais<br>Glândula Pituitaria de uma salamandra arco iris.(Tenho)<br>10 ml fluido espinal de um coelho de pulo longo.(Tenho)<br>Secundários (tenho todos)<br>Agua destilada, 3 petalas de uma cor branca elfica pura, 8gm pó de dente de dragão (planta) e 5 gm do caule de flores castanha.</p>"
+  },
+  "items": [
+    {
+      "name": "Acrobacia",
+      "type": "pericia",
+      "sort": 100,
+      "system": {
+        "atributo": "des",
+        "tipo": "core",
+        "pontos": 2,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Atletismo",
+      "type": "pericia",
+      "sort": 200,
+      "system": {
+        "atributo": "for",
+        "tipo": "core",
+        "pontos": 0,
+        "bonus": 2,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Blefar",
+      "type": "pericia",
+      "sort": 300,
+      "system": {
+        "atributo": "car",
+        "tipo": "core",
+        "pontos": 6,
+        "bonus": 1,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Culinária",
+      "type": "pericia",
+      "sort": 400,
+      "system": {
+        "atributo": "sab",
+        "tipo": "core",
+        "pontos": 3,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Furtividade",
+      "type": "pericia",
+      "sort": 500,
+      "system": {
+        "atributo": "des",
+        "tipo": "core",
+        "pontos": 6,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Intimidação",
+      "type": "pericia",
+      "sort": 600,
+      "system": {
+        "atributo": "car",
+        "tipo": "core",
+        "pontos": 0,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Intuição",
+      "type": "pericia",
+      "sort": 700,
+      "system": {
+        "atributo": "sab",
+        "tipo": "core",
+        "pontos": 8,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Investigação",
+      "type": "pericia",
+      "sort": 800,
+      "system": {
+        "atributo": "sab",
+        "tipo": "core",
+        "pontos": 9,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Lidar com Animais",
+      "type": "pericia",
+      "sort": 900,
+      "system": {
+        "atributo": "car",
+        "tipo": "core",
+        "pontos": 0,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Percepção",
+      "type": "pericia",
+      "sort": 1000,
+      "system": {
+        "atributo": "sab",
+        "tipo": "core",
+        "pontos": 9,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Persuasão",
+      "type": "pericia",
+      "sort": 1100,
+      "system": {
+        "atributo": "car",
+        "tipo": "core",
+        "pontos": 7,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Procurar",
+      "type": "pericia",
+      "sort": 1200,
+      "system": {
+        "atributo": "sab",
+        "tipo": "core",
+        "pontos": 5,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Sobrevivência",
+      "type": "pericia",
+      "sort": 1300,
+      "system": {
+        "atributo": "sab",
+        "tipo": "core",
+        "pontos": 0,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Truque de Mãos",
+      "type": "pericia",
+      "sort": 1400,
+      "system": {
+        "atributo": "des",
+        "tipo": "core",
+        "pontos": 6,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Percepção Espiritual",
+      "type": "pericia",
+      "sort": 1500,
+      "system": {
+        "atributo": "sab",
+        "tipo": "core",
+        "pontos": 7,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "C (Artes)",
+      "type": "pericia",
+      "sort": 1600,
+      "system": {
+        "atributo": "int",
+        "tipo": "core",
+        "pontos": 0,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "C (Cultura)",
+      "type": "pericia",
+      "sort": 1700,
+      "system": {
+        "atributo": "int",
+        "tipo": "core",
+        "pontos": 3,
+        "bonus": 2,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "C (História)",
+      "type": "pericia",
+      "sort": 1800,
+      "system": {
+        "atributo": "int",
+        "tipo": "core",
+        "pontos": 3,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "C (Literatura)",
+      "type": "pericia",
+      "sort": 1900,
+      "system": {
+        "atributo": "int",
+        "tipo": "core",
+        "pontos": 0,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "C (Medicina)",
+      "type": "pericia",
+      "sort": 2000,
+      "system": {
+        "atributo": "sab",
+        "tipo": "core",
+        "pontos": 5,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "C (Místico)",
+      "type": "pericia",
+      "sort": 2100,
+      "system": {
+        "atributo": "sab",
+        "tipo": "core",
+        "pontos": 0,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "C (Político)",
+      "type": "pericia",
+      "sort": 2200,
+      "system": {
+        "atributo": "int",
+        "tipo": "core",
+        "pontos": 0,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Esquiva",
+      "type": "pericia",
+      "sort": 2300,
+      "system": {
+        "atributo": "des",
+        "tipo": "core",
+        "pontos": 4,
+        "bonus": 0,
+        "base": 10,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "U (Armas Curto Alcance)",
+      "type": "pericia",
+      "sort": 2400,
+      "system": {
+        "atributo": "des",
+        "tipo": "core",
+        "pontos": 1,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "U (Armas Longo Alcance)",
+      "type": "pericia",
+      "sort": 2500,
+      "system": {
+        "atributo": "des",
+        "tipo": "core",
+        "pontos": 7,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Iniciativa",
+      "type": "pericia",
+      "sort": 2600,
+      "system": {
+        "atributo": "des",
+        "tipo": "core",
+        "pontos": 2,
+        "bonus": 0,
+        "base": 0,
+        "descricao": ""
+      }
+    },
+    {
+      "name": "Revólver",
+      "type": "arma",
+      "sort": 100,
+      "system": {
+        "dano": "2d6+2",
+        "pericia": "U (Armas Longo Alcance)",
+        "bonusAtaque": 0,
+        "carregador": {
+          "value": 6,
+          "max": 6
+        },
+        "descricao": "<p>Revólver [6] — 2d6+2 de dano.</p>"
+      }
+    },
+    {
+      "name": "Revólver +1",
+      "type": "arma",
+      "sort": 200,
+      "system": {
+        "dano": "2d6+3",
+        "pericia": "U (Armas Longo Alcance)",
+        "bonusAtaque": 0,
+        "carregador": {
+          "value": 6,
+          "max": 6
+        },
+        "descricao": "<p>Revólver+1 [6] — 2d6+3 de dano. Valor: 35 L.</p>"
+      }
+    },
+    {
+      "name": "AK-47",
+      "type": "arma",
+      "sort": 300,
+      "system": {
+        "dano": "4d6+4",
+        "pericia": "U (Armas Longo Alcance)",
+        "bonusAtaque": 0,
+        "carregador": {
+          "value": 40,
+          "max": 40
+        },
+        "descricao": "<p>AK-47 [40] — 4d6+4 de dano. 3 pentes de 40 de AK-47.</p>"
+      }
+    },
+    {
+      "name": "Adaga +1",
+      "type": "arma",
+      "sort": 400,
+      "system": {
+        "dano": "",
+        "pericia": "U (Armas Curto Alcance)",
+        "bonusAtaque": 0,
+        "carregador": {
+          "value": 0,
+          "max": 0
+        },
+        "descricao": "<p>Adaga +1 com uma joia vermelha no cabo. Valor: 150 L.</p><p>Bainha envenenada (2 aplicações): 1d6 de dano, CD 15; aumenta em +3 para cada instância de crítico e paralisa.</p>"
+      }
+    },
+    {
+      "name": "Projeção Astral dos Mortos",
+      "type": "poder",
+      "sort": 100,
+      "system": {
+        "custo": 4,
+        "descricao": "<p>Falar com mortos. O uso de óleos como incenso pode ajudar na projeção astral dos mortos. Limpar a essência também.</p>"
+      }
+    },
+    {
+      "name": "Purificação de Mortos-Vivos",
+      "type": "poder",
+      "sort": 200,
+      "system": {
+        "custo": 5,
+        "descricao": "<p>Precisa de um amuleto do deus do sol dourado; é preciso prender o zumbi e usar 30 peças de ouro. Fazer uma reza em nosso próprio nome e uma vela.</p>"
+      }
+    },
+    {
+      "name": "Corporização de Espíritos",
+      "type": "poder",
+      "sort": 300,
+      "system": {
+        "custo": 2,
+        "descricao": "<p>Custo de 2 de espiritualidade <strong>por turno</strong>. Dá forma física a espíritos para permitir bater neles. Leva 3 turnos e exige um amuleto do deus do sol.</p>"
+      }
+    }
+  ]
+}

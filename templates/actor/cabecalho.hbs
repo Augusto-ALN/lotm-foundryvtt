@@ -1,0 +1,47 @@
+<header class="aug-cabecalho">
+  <img class="aug-retrato" src="{{actor.img}}" alt="{{actor.name}}" title="{{localize 'AUG.Retrato.dica'}}" data-edit="img" {{#if editable}}data-action="editarImagem"{{/if}}>
+
+  <div class="aug-identidade">
+    <div class="campo campo-nome">
+      <label>{{localize "AUG.Cabecalho.nome"}}</label>
+      <input type="text" name="name" value="{{actor.name}}">
+    </div>
+    <div class="campo campo-prof">
+      <label>{{localize "AUG.Cabecalho.profissao"}}</label>
+      <input type="text" name="system.profissao" value="{{system.profissao}}">
+    </div>
+    <div class="campo campo-peq">
+      <label>{{localize "AUG.Cabecalho.idade"}}</label>
+      <input type="number" name="system.idade" value="{{system.idade}}" min="0">
+    </div>
+    <div class="campo campo-peq">
+      <label>{{localize "AUG.Cabecalho.nivel"}}</label>
+      <input type="number" name="system.nivel" value="{{system.nivel}}" min="1">
+    </div>
+    <div class="campo campo-peq">
+      <label>{{localize "AUG.Cabecalho.inspiracao"}}</label>
+      <input type="number" name="system.inspiracao" value="{{system.inspiracao}}" min="0">
+    </div>
+  </div>
+
+  <div class="aug-recursos">
+    <div class="recurso recurso-vida">
+      <label><i class="fa-solid fa-heart"></i> {{localize "AUG.Cabecalho.vida"}}</label>
+      <div class="par">
+        <input type="number" name="system.vida.value" value="{{system.vida.value}}" title="{{localize 'AUG.Cabecalho.vidaAtual'}}">
+        <span>/</span>
+        <input type="number" name="system.vida.max" value="{{system.vida.max}}" min="0" title="{{localize 'AUG.Cabecalho.vidaMax'}}">
+      </div>
+      <div class="barra"><span style="width: {{vidaPct}}%"></span></div>
+    </div>
+    <div class="recurso recurso-esp">
+      <label><i class="fa-solid fa-ghost"></i> {{localize "AUG.Cabecalho.espiritualidade"}}</label>
+      <div class="par">
+        <input type="number" name="system.espiritualidade.value" value="{{system.espiritualidade.value}}">
+        <span>/</span>
+        <input type="number" name="system.espiritualidade.max" value="{{system.espiritualidade.max}}" min="0">
+      </div>
+      <div class="barra"><span style="width: {{espPct}}%"></span></div>
+    </div>
+  </div>
+</header>
