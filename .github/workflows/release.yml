@@ -1,0 +1,28 @@
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set version and download URL in system.json
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/lotm.zip"
+          jq --arg v "$VERSION" --arg u "$URL" '.version = $v | .download = $u' system.json > system.tmp && mv system.tmp system.json
+
+      - name: Build zip
+        run: zip -r lotm.zip system.json README.md assets exemplos lang module styles templates
+
+      - name: Upload release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" system.json lotm.zip --clobber
