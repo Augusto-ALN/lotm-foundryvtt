@@ -90,7 +90,7 @@
       "titulo": "Carteira",
       "libras": "Libras",
       "xelins": "Xelins",
-      "cents": "Centavos"
+      "cents": "Cents"
     },
     "Inventario": {
       "armas": "Armas",
@@ -171,6 +171,14 @@
     },
     "Permissoes": {
       "personagem": "Configurar permissões do personagem"
+    },
+    "Calendario": {
+      "titulo": "Calendário",
+      "abrir": "Abrir o calendário",
+      "era": "Quinta Era",
+      "data": "Data atual",
+      "definir": "Definir data",
+      "avancar": "Avançar o dia"
     }
   }
 }

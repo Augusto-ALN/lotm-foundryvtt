@@ -7,6 +7,7 @@ import { AugItemSheet } from "./sheets/item-sheet.mjs";
 import { importarFichas } from "./importar.mjs";
 import { abrirPermissoes } from "./permissoes.mjs";
 import { garantirPasta } from "./imagens.mjs";
+import "./calendario.mjs";
 
 // Só o Mestre pode criar pastas: ele deixa pronta a pasta das imagens dos personagens.
 Hooks.once("ready", () => game.user.isGM && garantirPasta());

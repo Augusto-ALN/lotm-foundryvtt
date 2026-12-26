@@ -1,0 +1,29 @@
+<section>
+  <header class="cal-topo">
+    <i class="fa-solid fa-gear" inert></i>
+    <div>
+      <h2>{{mes}}</h2>
+      <p>{{ano}} · {{localize "AUG.Calendario.era"}}</p>
+    </div>
+    <i class="fa-solid fa-gear" inert></i>
+  </header>
+
+  <div class="cal-grade">
+    {{#each semana}}<span class="cal-semana">{{this}}</span>{{/each}}
+    {{#each dias}}<span class="cal-dia{{#if hoje}} hoje{{/if}}" {{#if hoje}}aria-current="date"{{/if}}>{{numero}}</span>{{/each}}
+  </div>
+
+  <p class="cal-extenso">{{extenso}}</p>
+
+  {{#if mestre}}
+  <footer class="cal-mestre">
+    <div class="cal-definir">
+      <input type="date" value="{{data}}" min="0001-01-01" max="9999-12-31" aria-label="{{localize "AUG.Calendario.data"}}">
+      <button type="button" data-action="definir">{{localize "AUG.Calendario.definir"}}</button>
+    </div>
+    <button type="button" class="cal-avancar" data-action="avancar">
+      <i class="fa-solid fa-forward-step" inert></i> {{localize "AUG.Calendario.avancar"}}
+    </button>
+  </footer>
+  {{/if}}
+</section>

@@ -221,3 +221,39 @@
 .lotm-dialogo .ajuste .restaurar { flex: 0 0 auto; width: 28px; height: 28px; }
 .lotm-dialogo .ou { font-size: 12px; opacity: .7; }
 .lotm-dialogo .escolher { width: auto; padding: 4px 16px; }
+
+/* ---- Calendário ---- */
+#lotm-data {
+  flex: 0 0 auto; width: 200px; height: 32px; margin-bottom: 8px; pointer-events: all;
+  background: #2b160c; color: #ecd9a8; border: 1px solid #a97c3f; border-radius: 4px; font-weight: bold;
+}
+#lotm-data:hover { background: #50200c; }
+
+.lotm-calendario .cal-topo {
+  display: flex; align-items: center; justify-content: space-between; padding: 8px 14px; text-align: center;
+  background: #2b160c; color: #ecd9a8; border: 4px double #a97c3f; border-radius: 4px;
+}
+.lotm-calendario .cal-topo i { font-size: 30px; color: #a97c3f; }
+.lotm-calendario .cal-topo h2 {
+  margin: 0; border: none; color: inherit; font: bold 30px "Modesto Condensed", serif; text-transform: capitalize;
+}
+.lotm-calendario .cal-topo p { margin: 0; letter-spacing: 1px; }
+.lotm-calendario .cal-grade {
+  display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; margin: 8px 0; padding: 6px;
+  border: 1px solid #a97c3f; border-radius: 4px; text-align: center;
+}
+.lotm-calendario .cal-semana { font-size: 11px; font-weight: bold; color: var(--aug-vinho); }
+.lotm-calendario .cal-dia { padding: 6px 0; border-radius: 3px; }
+.lotm-calendario .cal-dia:not(:empty) { background: rgba(80, 32, 12, .08); }
+.lotm-calendario .cal-dia.hoje {
+  background: var(--aug-vinho); color: #fff; font-weight: bold; box-shadow: 0 0 0 2px #a97c3f;
+}
+.lotm-calendario .cal-extenso { margin: 0; text-align: center; font-style: italic; }
+.lotm-calendario .cal-mestre { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.lotm-calendario .cal-definir { display: flex; gap: 6px; }
+.lotm-calendario .cal-definir > * { flex: 1; }
+.lotm-calendario input[type="date"] {
+  background: var(--aug-cinza-claro); color: var(--aug-texto); border: 1px solid #b9b0a8; color-scheme: light;
+}
+.lotm-calendario .cal-mestre button { background: var(--aug-marrom); color: #fff; border: 1px solid #a97c3f; }
+.lotm-calendario .cal-mestre button:hover { background: var(--aug-vinho); }

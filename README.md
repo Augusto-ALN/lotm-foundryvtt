@@ -34,6 +34,15 @@ O Mestre configura as permissões pelo botão direito:
 - **Tokens na cena**: botão direito no token e clique no cadeado do HUD.
 - **A própria ficha**: menu do cabeçalho da ficha.
 
+## Calendário
+
+A data atual aparece num botão acima da lista de jogadores, no canto inferior esquerdo. Clique nela para abrir o calendário.
+
+- **Mestre**: escolhe a data em **Definir data** ou passa para o dia seguinte com **Avançar o dia**.
+- **Jogadores**: só visualizam; a data muda na tela de todos na hora.
+
+A data começa em 14 de setembro de 1449, Quinta Era. Meses, anos bissextos e dias da semana seguem o calendário gregoriano.
+
 ## Fórmulas da planilha
 
 | Planilha | No sistema |
@@ -70,7 +79,7 @@ templates/               ficha do personagem e do item (Handlebars)
 styles/lotm.css     visual (cores da planilha)
 lang/pt-BR.json         textos
 exemplos/                Ermest Willingham (JSON para importar)
-ferramentas/             teste do importador de .xlsx
+ferramentas/             testes do importador de .xlsx e do calendário
 ```
 
 ## Retrato e token

@@ -2,7 +2,7 @@
   "id": "lotm",
   "title": "Lord of the Mysteries",
   "description": "<p>Sistema de RPG <em>Lord of the Mysteries</em> baseado na planilha Ficha Aug: atributos, perícias com Skill Points, Vida, Espiritualidade, Sanidade e Vontade, carteira, inventário, poderes, background e anotações.</p>",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -89,5 +89,5 @@
   "bugs": "https://github.com/Augusto-ALN/lotm-foundryvtt/issues",
   "readme": "https://github.com/Augusto-ALN/lotm-foundryvtt/blob/main/README.md",
   "manifest": "https://github.com/Augusto-ALN/lotm-foundryvtt/releases/latest/download/system.json",
-  "download": "https://github.com/Augusto-ALN/lotm-foundryvtt/releases/download/v1.1.0/lotm.zip"
+  "download": "https://github.com/Augusto-ALN/lotm-foundryvtt/releases/download/v1.2.0/lotm.zip"
 }

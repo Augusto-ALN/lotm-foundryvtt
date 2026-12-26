@@ -34,3 +34,21 @@ export function calcVontade(sanidade, nivel) {
   const fracao = sanidade / 11 - q;
   return q + Math.trunc(nivel / 4) + (fracao > 0.5 ? 2 : 1);
 }
+
+/** Datas do calendário em ISO (AAAA-MM-DD), sempre em UTC para o fuso não mudar o dia. */
+export function avancarDia(iso) {
+  const data = new Date(iso);
+  data.setUTCDate(data.getUTCDate() + 1);
+  return data.toISOString().slice(0, 10);
+}
+
+/** Células do mês a partir do domingo; as vazias antes do dia 1 vêm sem número. */
+export function gradeDoMes(iso) {
+  const data = new Date(iso);
+  const hoje = data.getUTCDate();
+  data.setUTCDate(1);
+  const vazias = data.getUTCDay();
+  data.setUTCMonth(data.getUTCMonth() + 1, 0);
+  const dias = Array.from({ length: data.getUTCDate() }, (_, i) => ({ numero: i + 1, hoje: i + 1 === hoje }));
+  return [...Array(vazias).fill({}), ...dias];
+}
